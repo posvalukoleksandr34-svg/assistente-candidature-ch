@@ -1,0 +1,1 @@
+"""Datenbankschicht (SQLite) fuer AI Bewerbung Assistant."""

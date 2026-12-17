@@ -1,0 +1,1 @@
+"""Konfigurationspaket fuer AI Bewerbung Assistant — Schweiz."""

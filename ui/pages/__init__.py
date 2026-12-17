@@ -1,0 +1,1 @@
+"""Seitenmodule fuer die Streamlit-Navigation."""
