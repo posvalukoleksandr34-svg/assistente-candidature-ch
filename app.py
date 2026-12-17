@@ -14,6 +14,7 @@ from services.profession_catalog import (
 )
 from ui.i18n import NAV_KEYS, normalize_lang, t
 from ui.pages.documents import render_documents_page
+from ui.pages.letters import render_letters_page
 from ui.pages.profile import render_profile_page
 from ui.pages.settings import render_settings_page
 
@@ -165,11 +166,7 @@ def main() -> None:
             t("stage.search_details", lang, profession=display_profession),
         )
     elif selected_key == "letters":
-        _render_stage_notice(
-            t("stage.letters_title", lang),
-            t("stage.letters_label", lang),
-            t("stage.letters_details", lang, profession=display_profession),
-        )
+        render_letters_page(lang, active_profession.rsplit(" [", 1)[0].split(" · ")[0])
     elif selected_key == "applications":
         _render_stage_notice(
             t("stage.applications_title", lang),
